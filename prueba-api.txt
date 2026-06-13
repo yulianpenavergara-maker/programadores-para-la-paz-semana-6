@@ -1,0 +1,8 @@
+Prueba GET /incidencia:
+URL: https://glorious-space-xylophone-qvq799w7xqp2zrw14-3000.app.github.dev/incidencia
+Respuesta: {"mensaje":"Listado de incidencias","data":[]}
+
+Prueba POST /incidencia:
+URL: https://glorious-space-xylophone-qvq799w7xqp2zrw14-3000.app.github.dev/incidencia
+Datos enviados: {"id": 1, "descripcion": "prueba desde curl"}
+Respuesta: {"mensaje":"Incidencia recibida","data":{"id":1,"descripcion":"prueba desde curl"}}

@@ -1,0 +1,8 @@
+Lo más importante que aprendí fue a crear un servidor básico con Node.js y Express. Antes no sabía cómo un programa podía 
+"escuchar" peticiones desde el navegador.
+
+La mayor dificultad fue probar el método POST, porque desde el navegador solo funciona GET. Tuve que aprender a usar 
+curl/Postman para enviar datos.
+
+Conclusión: Express hace mucho más fácil crear APIs comparado con hacerlo solo con Node.js puro. Ahora entiendo cómo 
+funcionan las rutas GET y POST que usan todas las páginas web.
